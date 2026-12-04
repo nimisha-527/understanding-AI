@@ -1,6 +1,53 @@
 # How NLP works?
 So, we have seen what is NLP, now we will go through the steps on what goes on when you add a text or speech or docs on your GPT till you get response.
 
+```mermaid
+flowchart TD
+    A["1. Text, Speech, or Document Input"] --> B["2. Pre-processing"]
+    B --> B1["Remove special characters"]
+    B --> B2["Lemmatize words"]
+    B --> B3["Remove repetitive stop words"]
+    B --> B4["Simplify large documents"]
+
+    B1 --> C["3. Language Analysis"]
+    B2 --> C
+    B3 --> C
+    B4 --> C
+
+    C --> C1["Identify parts of speech"]
+    C --> C2["Determine meaning"]
+    C --> C3["Analyze sentiment"]
+    C --> C4["Recognize entities"]
+    C --> C5["Interpret context"]
+
+    C1 --> D["4. Text Representation"]
+    C2 --> D
+    C3 --> D
+    C4 --> D
+    C5 --> D
+
+    D --> D1["Traditional representation"]
+    D --> D2["Word embeddings"]
+    D --> D3["Context embeddings"]
+    D1 --> E["5. Model Training"]
+    D2 --> E
+    D3 --> E
+
+    E --> E1["Traditional statistical models"]
+    E --> E2["Neural networks"]
+    E --> E3["LLMs and fine-tuning"]
+
+    E1 --> F["6. Output Response"]
+    E2 --> F
+    E3 --> F
+
+    F --> F1["Text reply"]
+    F --> F2["Voice response"]
+    F --> F3["Translation"]
+    F --> F4["Summary"]
+    F --> F5["Prediction"]
+```
+
 ## Steps
 1.  **Text or speech Input** : The data is fead to the machine.
      - User gives the text in form of sentence or document.
@@ -30,7 +77,7 @@ So, we have seen what is NLP, now we will go through the steps on what goes on w
          - NLP uses **neural networks**.
          - Instead of relying on the human designed features, the neural networks automatically learn from the pattern of large data.
          - It can read and understand the grammer, relationship and meaning behind the words more effectively.
-        - LLMs are trained on massive datasets that can be reused to fine tune the tasks further.
+         - LLMs are trained on massive datasets that can be reused to fine tune the tasks further.
 9.  **Output Response** : The model now produces the results.
       - Text reply
       - Voice response
