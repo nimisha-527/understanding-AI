@@ -1,9 +1,9 @@
 # How computers understand human language?
 
-• Humans communicate in many different languages, but computer works with numbers.
-• To simplify this NLP helps computer to convert human language to machine language.
-• It summarizes text, videos and documents in a way that is understandable by computers.
-• It helps computers understand the human language by analysing the structure, context of text or speech and meaning.
+- Humans communicate in many different languages, but computer works with numbers.
+- To simplify this NLP helps computer to convert human language to machine language.
+- It summarizes text, videos and documents in a way that is understandable by computers.
+- It helps computers understand the human language by analysing the structure, context of text or speech and meaning.
 
 ## Example diagram
 
