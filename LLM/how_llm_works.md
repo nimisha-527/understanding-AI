@@ -1,0 +1,3 @@
+1 [Transformers](./Transformers/1%20transformers_explanation.md) are the foundational architecture behind modern Large Language Models (LLMs). They process entire sequences of data in parallel, enabling efficient training and long-range context retention.
+
+2 [next-token_prediction_and_context_in_llms.md](./Transformers/2%20next_token_prediction_and_context_in_llms.md) explains how LLMs use context to predict the next token in a sequence, highlighting the distinction between next-token prediction and response generation.
